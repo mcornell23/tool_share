@@ -1,0 +1,13 @@
+# Security
+.env
+
+# Python clutter
+__pycache__/
+*.py[cod]
+venv/
+
+# Database (optional - usually you don't want to upload your local test data)
+db.sqlite3
+
+# Media (optional - usually you don't upload user-uploaded test images)
+media/
